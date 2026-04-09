@@ -1,6 +1,7 @@
-fastapi
-uvicorn
+streamlit
 langgraph
-python-dotenv
 groq
+python-dotenv
 fpdf
+requests
+pillow
