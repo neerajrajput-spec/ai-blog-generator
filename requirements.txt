@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+langgraph
+python-dotenv
+groq
+fpdf
